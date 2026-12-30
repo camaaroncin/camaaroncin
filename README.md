@@ -29,7 +29,7 @@
 
 ```javascript
 const aaron = {
-    passions: ["🏀 Basketball", "🎮 Gaming", "🎵 Music", "🏍️ Motorcycling"],
+    passions: ["🏀 Basketball", "🎮 Gaming", "🎵 Music", "🏍️ Riding"],
     values: ["Continuous Learning", "Problem Solving", "Team Collaboration"],
     goals: ["Master Web Developer", "Contribute to Open Source", "Build Solutions"]
 };
