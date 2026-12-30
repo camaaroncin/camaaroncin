@@ -15,7 +15,7 @@
 ## 👨‍💻 About Me
 
 - 🎓 Software Engineer Student
-- 💼 Professional Fullstack Developer
+- 💼 Professional Full Stack Developer
 - 🌱 Currently expanding my knowledge in Cloud Architecture and DevOps
 - 💡 Passionate about creating efficient and scalable solutions
 - 🤝 Open to collaborating on innovative projects
@@ -29,7 +29,7 @@
 
 ```javascript
 const aaron = {
-    passions: ["🏀 Basketball", "🎮 Gaming", "🎵 Music"],
+    passions: ["🏀 Basketball", "🎮 Gaming", "🎵 Music", "🏍️ Motorcycling],
     values: ["Continuous Learning", "Problem Solving", "Team Collaboration"],
     goals: ["Master Web Developer", "Contribute to Open Source", "Build Solutions"]
 };
@@ -39,8 +39,8 @@ const aaron = {
 
 <div align="center">
     
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aarondev16/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)](https://camaaron.com/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/camaaroncin/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)](https://camaaroncin.com/)
 [![Gmail](https://img.shields.io/badge/Gmail-%23D14836.svg?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aaronoso0704@gmail.com)
 </div>
 
